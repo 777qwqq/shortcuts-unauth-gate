@@ -1,0 +1,12 @@
+{
+	Filter = {
+		Bundles = ( "com.apple.shortcuts" );
+		Executables = (
+			"Shortcuts",
+			"ShortcutsIntents",
+			"BackgroundShortcutRunner",
+			"com.apple.WorkflowKit.ShortcutsIntents",
+			"com.apple.WorkflowKit.BackgroundShortcutRunner"
+		);
+	};
+}

@@ -1,0 +1,38 @@
+name: Build deb
+
+on: [push, workflow_dispatch]
+
+jobs:
+  build:
+    name: Build rootless deb
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install ldid
+        run: brew install ldid
+
+      - name: Setup Theos
+        run: |
+          git clone --depth=1 https://github.com/theos/theos.git $HOME/theos
+          curl -LO https://github.com/theos/sdks/archive/refs/heads/master.zip
+          unzip -q master.zip
+          mkdir -p $HOME/theos/sdks
+          mv sdks-master/* $HOME/theos/sdks/
+          rm -rf sdks-master master.zip
+          echo "THEOS=$HOME/theos" >> $GITHUB_ENV
+
+      - name: Build package
+        run: make package FINALPACKAGE=1
+
+      - name: Show package info
+        run: |
+          ls -la packages/
+          dpkg-deb -I packages/*.deb | head -20
+
+      - name: Upload deb artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: deb-package
+          path: packages/*.deb

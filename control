@@ -1,0 +1,10 @@
+Package: cn.qwq
+Name: Shortcuts Unauth Gate
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: 777qwq <243122037@qq.com>
+Author: 777qwq <243122037@qq.com>
+Section: Tweaks
+Depends: mobilesubstrate (>= 1.0), preferenceloader
+Description: Allow running sensitive Shortcuts actions without the confirmation/authentication prompt (iOS 15-17, rootless). Built for use with Triggr's Shortcuts trigger.
+Homepage: https://example.local
