@@ -15,5 +15,5 @@ BUNDLE_NAME = UnauthGatePrefs
 UnauthGatePrefs_FILES = Prefs/UnauthGatePrefs.m
 UnauthGatePrefs_INSTALL_PATH = /Library/PreferenceBundles
 UnauthGatePrefs_FRAMEWORKS = Foundation
-UnauthGatePrefs_PRIVATE_FRAMEWORKS = Preferences
+UnauthGatePrefs_LDFLAGS = -Wl,-undefined,dynamic_lookup
 include $(THEOS_MAKE_PATH)/bundle.mk
