@@ -15,7 +15,7 @@ jobs:
 
       - name: Setup Theos
         run: |
-          git clone --depth=1 https://github.com/theos/theos.git $HOME/theos
+          git clone --depth=1 --recursive https://github.com/theos/theos.git $HOME/theos
           curl -LO https://github.com/theos/sdks/archive/refs/heads/master.zip
           ditto -x -k master.zip sdks-x
           mkdir -p $HOME/theos/sdks
