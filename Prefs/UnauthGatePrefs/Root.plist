@@ -1,0 +1,18 @@
+{
+	title = "Shortcuts Unauth Gate";
+	items = (
+		{
+			cell = PSGroupCell;
+			header = "Shortcuts Unauth Gate (by 777qwq)";
+			footerText = "When enabled, sensitive Shortcuts actions (e.g. triggered from Triggr) run without the confirmation / authentication prompt. OS-level restrictions still apply: the device must be unlocked, and not every sensitive action can be bypassed. Works in the Shortcuts app and in background runner processes.";
+		},
+		{
+			cell = PSSwitchCell;
+			label = "Run sensitive actions unauthenticated";
+			defaults = "cn.qwq";
+			key = "allowRunningUnauthenticatedActions";
+			default = 1;
+			PostNotification = "cn.qwq/ReloadPrefs";
+		}
+	);
+}
