@@ -17,10 +17,10 @@ jobs:
         run: |
           git clone --depth=1 https://github.com/theos/theos.git $HOME/theos
           curl -LO https://github.com/theos/sdks/archive/refs/heads/master.zip
-          unzip -q master.zip
+          ditto -x -k master.zip sdks-x
           mkdir -p $HOME/theos/sdks
-          mv sdks-master/* $HOME/theos/sdks/
-          rm -rf sdks-master master.zip
+          mv sdks-x/sdks-master/* $HOME/theos/sdks/
+          rm -rf sdks-x master.zip
           echo "THEOS=$HOME/theos" >> $GITHUB_ENV
 
       - name: Build package
