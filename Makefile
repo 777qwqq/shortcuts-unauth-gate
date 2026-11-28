@@ -13,6 +13,7 @@ include $(THEOS_MAKE_PATH)/tweak.mk
 
 BUNDLE_NAME = UnauthGatePrefs
 UnauthGatePrefs_FILES = UnauthGatePrefs/UnauthGatePrefs.m
+UnauthGatePrefs_CFLAGS = -fobjc-arc
 UnauthGatePrefs_INSTALL_PATH = /Library/PreferenceBundles
 UnauthGatePrefs_FRAMEWORKS = Foundation
 UnauthGatePrefs_LDFLAGS = -Wl,-undefined,dynamic_lookup

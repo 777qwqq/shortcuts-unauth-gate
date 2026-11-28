@@ -1,9 +1,9 @@
 {
-	Filter = { Bundles = ( "com.apple.Preferences" ); };
-	entry = {
-		cell = PSLinkCell;
-		label = "Shortcuts Unauth Gate";
-		bundle = "UnauthGatePrefs";
-		isController = 1;
-	};
+        Filter = { Bundles = ( "com.apple.Preferences" ); };
+        entry = {
+                cell = PSLinkCell;
+                label = "Shortcuts 认证绕过";
+                bundle = "UnauthGatePrefs";
+                isController = 1;
+        };
 }

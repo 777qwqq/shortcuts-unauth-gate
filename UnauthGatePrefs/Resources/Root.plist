@@ -1,14 +1,14 @@
 {
-	title = "Shortcuts Unauth Gate";
+	title = "Shortcuts 认证绕过";
 	items = (
 		{
 			cell = PSGroupCell;
-			header = "Shortcuts Unauth Gate (by 777qwq)";
-			footerText = "When enabled, sensitive Shortcuts actions (e.g. triggered from Triggr) run without the confirmation / authentication prompt. OS-level restrictions still apply: the device must be unlocked, and not every sensitive action can be bypassed. Works in the Shortcuts app and in background runner processes.";
+			header = "敏感动作免认证";
+			footerText = "开启后，Shortcuts 的敏感动作（包括由 Triggr 触发的）运行时不再弹出确认 / Face ID 预检。注意：系统级限制仍然生效——设备必须先解锁，且并非所有敏感动作都能跳过。对 Shortcuts 应用与后台 runner 进程均生效。";
 		},
 		{
 			cell = PSSwitchCell;
-			label = "Run sensitive actions unauthenticated";
+			label = "敏感动作免确认/认证运行";
 			defaults = "cn.qwq";
 			key = "allowRunningUnauthenticatedActions";
 			default = 1;
